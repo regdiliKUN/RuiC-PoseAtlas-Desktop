@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # RuiC-PoseAtlas Desktop 图标更新
 
 此仓库保存 Windows 桌面版的蓝紫色人台标志，以及嵌入新图标的启动程序。
